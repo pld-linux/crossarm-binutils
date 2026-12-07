@@ -10,7 +10,7 @@ Summary(pt_BR.UTF-8):	Utilitários para desenvolvimento de binários da GNU - AR
 Summary(tr.UTF-8):	GNU geliştirme araçları - ARM binutils
 Name:		crossarm-binutils
 Version:	2.46
-Release:	1
+Release:	2
 License:	GPL
 Group:		Development/Tools
 Source0:	https://ftp.gnu.org/gnu/binutils/binutils-with-gold-%{version}.tar.lz
@@ -30,7 +30,7 @@ BuildRequires:	zlib-devel
 ExcludeArch:	arm
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
-%define		target		arm-linux%{?with_gnueabi:-gnueabi}
+%define		target		arm-pld-linux%{?with_gnueabi:-gnueabi}
 %define		arch		%{_prefix}/%{target}
 
 %description
